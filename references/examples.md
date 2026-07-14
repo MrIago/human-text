@@ -82,3 +82,24 @@ the people." (was an em-dash contrast) · "Two plans exist. Only one is honest."
 **UI microcopy: apology + passive.** "Oops! Something went wrong and your changes
 couldn't be saved." → "We couldn't save your changes. Check your connection and
 try again."
+
+**Jargon stack + emphasis crutch.** "In today's fast-paced landscape, we need to
+lean into discomfort and navigate uncertainty with clarity. This matters because
+your competition isn't waiting." → "Move faster. Your competition is."
+
+**Adverbs + lazy extreme.** "This is genuinely one of the hardest problems, and
+literally everyone gets it wrong at first." → "Most teams get this wrong at
+first. Ours did, twice."
+
+**Vague declarative + hedge-reassurance.** "The implications are significant.
+Not always. Not perfectly. But often enough to matter." → "Teams that skipped
+the review shipped 3x more hotfixes last quarter."
+
+**Rhetorical setup + self-answered question.** "What if I told you the best
+teams don't optimize for productivity? Here's what I mean: they optimize for
+learning. Think about it." → "The best teams optimize for learning, not
+productivity."
+
+**Meta-narration.** "You already know this, but let me walk you through it. The
+rest of this post explains the three reasons migrations fail." → "Migrations
+fail for three reasons." (then the reasons, no tour guide.)

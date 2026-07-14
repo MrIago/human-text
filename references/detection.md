@@ -32,9 +32,33 @@ instead of gutting it. The rule: look for **clusters**, not isolated hits.
 - **Unsourced claims.** Most of the web is unsourced. It proves nothing.
 - **Correct, complex formatting.** Visual editors and templates produce clean
   output with no AI.
+- **Information-bearing adverbs.** The adverb ban (pattern 34) targets empty
+  intensifiers. "The cron runs daily", "she replied curtly", "it fails
+  intermittently" carry real information; leave them.
+- **True absolutes.** "Never commit secrets", "always run the migration first"
+  in a spec, rule, or safety doc are correct as written. Lazy extremes (pattern
+  35) are the *vague* sweep ("everyone knows"), not the genuine rule.
+- **A question in a tutorial.** Didactic writing asks and answers questions on
+  purpose. The tell is the essay that leans on self-answered questions as its
+  engine, not one "So what changed?" in a walkthrough.
 
 When in doubt: a single em dash means nothing; em dashes plus rule-of-three plus
 "vibrant tapestry" plus a "Conclusion" section is a confession.
+
+## Scoring rubric (for the "rate how AI it sounds" route)
+
+Rate 1-10 per dimension, report the total out of 50 with the cluster evidence:
+
+| Dimension | Question |
+|---|---|
+| Directness | Statements, or announcements and setups? |
+| Rhythm | Varied sentence lengths, or metronomic cadence? |
+| Trust | Respects the reader, or hand-holds and hedges? |
+| Authenticity | Specific and voiced, or interchangeable with any blog? |
+| Density | Everything earns its place, or padding and ceremony? |
+
+Below 35/50, the text needs a rewrite pass. Score the *clusters*: one tell in an
+otherwise sharp text should barely move a dimension.
 
 ## Signs of human writing (preserve these)
 

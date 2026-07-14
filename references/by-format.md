@@ -72,7 +72,8 @@ benefit. Cut the first paragraph if it is fluff (it usually is).
 
 - **Too formal:** "utilize" → "use", "in order to" → "to", "at this point in
   time" → "now", "for the purpose of" → "to". Cut "very", "really", "quite",
-  "actually".
+  "actually", and every other empty intensifier (the full adverb rule is
+  pattern 34 in `patterns.md`; keep adverbs that carry information).
 - **Too generic:** add a number, name a real project, include a code example,
   mention a concrete edge case, quote real feedback.
 - **Too salesy:** superlatives → comparisons, "revolutionary" → "different

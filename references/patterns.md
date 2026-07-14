@@ -105,22 +105,32 @@ need a config file. The system saves results automatically."
 
 ### Structural tells (from stop-slop, same family)
 - **Binary contrasts:** "The answer isn't X. It's Y.", "It feels like X. It's
-  actually Y.", "stops being X and starts being Y." → state Y directly.
-- **Negative listing:** "Not a A... not a B... a C." → state C, skip the runway.
-- **Dramatic fragmentation:** "Noun. That's it. That's the thing." → complete
-  sentences.
+  actually Y.", "stops being X and starts being Y.", "Not because X. Because Y.",
+  "doesn't mean X, but actually Y", "is about X but not Y", "not just X but also
+  Y", "X isn't the problem. Y is." → state Y directly, drop the negation runway.
+- **Negative listing:** "Not a A... not a B... a C.", "It wasn't X. It wasn't Y.
+  It was Z." → state C, skip the runway.
+- **Dramatic fragmentation:** "Noun. That's it. That's the thing.", "This unlocks
+  something. [Word]." → complete sentences.
 - **Rhetorical setups:** "What if [reframe]?", "Here's what I mean:", "Think about
   it:", "And that's okay." → make the point.
+- **Questions answered immediately:** a rhetorical question followed by its own
+  answer in the next sentence ("Why does this work? Because..."). → state the
+  claim; keep a question only when it genuinely hangs.
 - **False agency:** inanimate things with human verbs ("the complaint becomes a
-  fix", "the decision emerges", "the data tells us", "the market rewards"). →
+  fix", "the decision emerges", "the data tells us", "the market rewards", "a bet
+  lives or dies", "the culture shifts", "the conversation moves toward"). →
   name the human or use "you."
 - **Narrator-from-a-distance:** "Nobody designed this", "People tend to", "This
-  is why..." → put the reader in the room.
+  is why...", "This happens because..." → put the reader in the room.
 - **Wh- sentence starters as a crutch:** "What makes this hard is..." → name the
-  specific thing. "The constraint is..."
+  specific thing. "The constraint is..." Same family: paragraphs opening with
+  "So," and sentences opening with "Look,".
+- **Formulaic narrative templates:** "By the time X, I was Y.", "X that isn't Y"
+  (indirect for "X is broken"). → say the plain version.
 - **Business jargon:** navigate, unpack, lean into, landscape, game-changer,
-  double down, deep dive, circle back, on the same page, moving forward. → plain
-  verbs.
+  double down, deep dive, take a step back, circle back, on the same page,
+  moving forward. → plain verbs.
 
 ---
 
@@ -172,10 +182,15 @@ fine; a run is engineered. **Fix:** vary length, make the concrete claim.
 becomes a trap", "the architecture of Z"). **Fix:** the concrete claim it gestures
 at.
 
-### 33. Conversational rhetorical openers
+### 33. Conversational rhetorical openers / throat-clearing
 **Watch:** fake-candid hooks before a routine point ("Honestly?", "Look,", "Here's
 the thing", "Let's be honest", "Real talk") used as standalone pause-and-reveal.
-**Fix:** just say the thing.
+The full throat-clearing family: any "here's what/this/that/why" construction,
+"It turns out", "The uncomfortable truth is", "The truth is,", "The real [X] is",
+"Let me be clear", "I'll say it again:", "I'm going to be honest", "Can we talk
+about", "Here's what I find interesting", "Here's the problem though".
+**Fix:** just say the thing. The sentence after the opener is the content; keep
+that one.
 
 ---
 
@@ -230,3 +245,63 @@ before the real content. **Fix:** delete the warm-up line; let the heading work.
 function was added to replace the previous approach..."). **Fix:** describe what
 it does now. Exception: changelogs, release notes, migration guides are
 legitimately version-scoped.
+
+### 34. Adverb pile-up
+**Watch:** emphasis adverbs and intensifiers carrying no information: really,
+just, actually, literally, genuinely, honestly, simply, truly, deeply,
+fundamentally, inherently, inevitably, incredibly, interestingly, importantly,
+crucially, notably, and most other -ly intensifiers. AI leans on them to fake
+conviction.
+**Fix:** delete; the sentence almost always survives and gets stronger. Keep an
+adverb only when it carries real information ("the job runs weekly", "she
+answered curtly"). If the emphasis mattered, prove it with a specific instead.
+
+### 35. Lazy extremes
+**Watch:** every, always, never, everyone, everybody, nobody, all, none doing
+vague work ("everyone knows", "this always fails", "nobody reads docs"). False
+authority through sweep.
+**Fix:** the real quantity or a named case. "Three of the five teams I asked"
+beats "everyone." (A true absolute in a spec or rule, like "never commit
+secrets", is fine; see `detection.md`.)
+
+### 36. Vague declaratives
+**Watch:** sentences that announce importance without naming the thing: "The
+reasons are structural", "The implications are significant", "The stakes are
+high", "The consequences are real", "This is the deepest problem".
+**Fix:** replace with the specific reason, implication, stake, or consequence.
+If you cannot name it, cut the sentence; it was decoration.
+
+### 37. Emphasis crutches
+**Watch:** "Full stop.", "Period.", "Let that sink in.", "Make no mistake",
+"This matters because", "Here's why that matters", "Read that again."
+**Fix:** delete. If the point needs the crutch to land, the point is weak;
+strengthen the claim instead of the framing.
+
+### 38. Meta-commentary and self-narration
+**Watch:** the text announcing its own structure or winking at the reader:
+"Plot twist:", "Spoiler:", "Hint:", "You already know this, but", "But that's
+another post", "The rest of this essay explains...", "Let me walk you
+through...", "In this section, we'll...", "As we'll see...", "I want to
+explore...", "X is a feature, not a bug", "dressed up as".
+**Fix:** delete the announcement, deliver the content. The essay should move,
+not narrate its own movement. (Overlaps with 28; this is the essay-internal
+variant.)
+
+### 39. Performative intimacy
+**Watch:** manufactured sincerity and false closeness: "I promise", "They
+exist, I promise", "trust me", "creeps in" (dramatizing a mundane process).
+**Fix:** cut, or replace with evidence. Trust is earned by specifics, not
+requested.
+
+### 40. Telling instead of showing
+**Watch:** announcing difficulty or significance rather than demonstrating it:
+"This is genuinely hard", "This is what leadership actually looks like", "This
+is what X actually looks like", "actually matters".
+**Fix:** show the hard part or the example and let the reader conclude. One
+concrete failure story outweighs any amount of "this is hard."
+
+### 41. Hedging disguised as reassurance
+**Watch:** clipped hedge-pairs softening a claim after the fact: "Not always.
+Not perfectly.", "Not every time. But often enough.", "Your mileage may vary."
+**Fix:** scope the claim honestly in the sentence itself ("this works for
+projects under 10k lines") or own it without the soft landing.
