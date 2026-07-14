@@ -219,7 +219,10 @@ dress a guess as fact.
 ### 23. Filler phrases
 "In order to" → "to" · "Due to the fact that" → "because" · "At this point in
 time" → "now" · "In the event that" → "if" · "has the ability to" → "can" · "It
-is important to note that" → cut it.
+is important to note that" / "It's worth noting" → cut it · "When it comes to X,"
+→ start at X · "At the end of the day" → cut it · "In a world where" / "In
+today's [X]" → cut the scene-setting, state the fact · "The reality is" → cut
+it, the sentence after it is the content.
 
 ### 25. Excessive hedging
 **Watch:** stacked qualifiers ("could potentially possibly be argued that... might
@@ -305,3 +308,15 @@ concrete failure story outweighs any amount of "this is hard."
 Not perfectly.", "Not every time. But often enough.", "Your mileage may vary."
 **Fix:** scope the claim honestly in the sentence itself ("this works for
 projects under 10k lines") or own it without the soft landing.
+
+### 42. Manufactured enthusiasm (the hype voice)
+**Watch:** the over-excited AI register, recognizable at a glance: exclamation
+points on routine statements ("Perfect!", "Amazing!", "Let's go!"), stacked
+superlatives ("incredible", "game-changing", "mind-blowing"), thrilled openers
+("We're SO excited to announce"), celebratory emoji garnish (🚀✨🎉), and cheer
+where information should be ("You're going to love this!").
+**Fix:** state the fact and let the reader decide how to feel. One exclamation
+point per text, if any, and only where a person would raise their voice.
+Enthusiasm is shown by specifics (what it does, what changed), never by volume.
+Alongside em dashes, "not X, it's Y" contrasts, and decorative emojis, this is
+one of the most instantly recognized tells by ordinary readers.

@@ -106,7 +106,13 @@ a hit needs the full fix):
 - Rhetorical question answered in the next sentence? State the claim.
 - A sentence that sounds like a pull-quote? Rewrite it as a plain claim.
 - Meta-narration ("as we'll see", "the rest of this post")? Delete; let it move.
+- Decorative emojis or exclamation points on routine statements? Remove; show
+  enthusiasm with specifics, not volume.
 - Generic upbeat closer? End with a fact, an action, or nothing.
+
+The three tells ordinary readers spot instantly, treat as near-hard rules: em
+dashes / travessões (the actual hard rule), "not X, it's Y" contrasts, and the
+hype voice (decorative emojis + over-excited tone, pattern 42).
 
 ## References
 
