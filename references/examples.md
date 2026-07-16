@@ -103,3 +103,47 @@ productivity."
 **Meta-narration.** "You already know this, but let me walk you through it. The
 rest of this post explains the three reasons migrations fail." → "Migrations
 fail for three reasons." (then the reasons, no tour guide.)
+
+## Writing in a person's voice (real corrections, pt-BR)
+
+Before/after pairs from generating first-person casual pt-BR in someone's voice.
+The "before" is the clean, AI-shaped draft; the "after" is what a person changed
+it to by hand. Write the "after" from the start; don't hand over the "before" to
+be fixed. Each pair isolates one move.
+
+**1. First line already screamed AI ("not X, it's Y").** The single most
+recognized tell; catch it in the opening.
+> Before: "IA hoje é meu ambiente primário de trabalho, não um autocomplete."
+> After: "Eu trabalho o dia todo dentro do meu editor."
+State the plain fact. Drop the contrast and the slogan-shaped "ambiente primário."
+
+**2. Reach for the exact specific, not the rounded paraphrase.** The real
+technical detail is the fingerprint that proves a person wrote it.
+> Before: "pedindo pra gravar uma linha por chamada no banco."
+> After: "pedindo pra parsear cada chamada e gravar uma linha por chamada, com um
+> id comum entre elas pra agregar os grupos e calcular o custo total e individual."
+Also "o parser" beats "a leitura do retorno." AI smooths specifics into
+interchangeable phrasing; the specific is what can't be faked.
+
+**3. Keep the real reaction, don't launder it.** Where the author actually feels
+something, let it show.
+> Before: "leu errado o retorno."
+> After: "leu com preguiça o retorno, mesmo eu tendo explicado detalhadamente pra
+> não fazer isso."
+The mild annoyance and the "even after I spelled it out" are what make it sound
+lived-in. Not fake emotion (that's hype voice, pattern 42), the real one.
+
+**4. Show the fact, cut the thesis sentence.** Announcing the lesson is an AI
+tell; let the action carry it.
+> Before: "Como percebi e o que fiz: eu não confio no 'está funcionando' quando é
+> dinheiro. Fui conferir direto no banco."
+> After: "Fui conferir direto no banco, comparei o que estava salvo com o valor
+> real, e o buraco apareceu na hora."
+Cut the pull-quote that states the principle. The reader draws it from what you
+did. Keep at most one plain reflective line, at the very end.
+
+**5. Don't attack third parties (context judgment, not a tell).** Even clean prose
+can carry a self-inflicted wound, e.g. an application answer that trashes the
+current employer or coworkers to look good by contrast.
+> Fix: cut it entirely. Prove the trait ("I prioritize quality") with evidence (a
+> rebuilt project, a concrete result), never by putting others down.

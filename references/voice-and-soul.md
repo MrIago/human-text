@@ -47,6 +47,12 @@ correct human voice. Do not inject opinions or first person into an API doc.
 > somewhere boring in the middle, but I keep thinking about those agents working
 > through the night.
 
+When generating in a person's voice, don't hand back the smooth, rounded version
+for them to rough up by hand: write it real from the start. The moves that do
+that (reach for the exact specific, keep the real reaction, show the fact instead
+of announcing the lesson) are shown as real before/after pairs in the "Writing in
+a person's voice" section of `examples.md`. Read those.
+
 ## Voice calibration (matching a sample)
 
 When the user provides a writing sample of their own, analyse it before
